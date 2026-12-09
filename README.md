@@ -30,3 +30,11 @@ This project is at an early stage. Please be patient; further screenshots and pr
 ## Disclaimer
 
 This is an unofficial fan translation project. No original game files, UMD images or copyrighted assets are distributed. Please use your own legally obtained copy.
+
+## First Look - December 2026
+
+<!-- december-2026-preview -->
+
+![English title screen - work in progress](screenshots/03_Saint_Seiya_Omega.png)
+
+*English title screen - work in progress*
