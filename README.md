@@ -1,6 +1,6 @@
 # Saint Seiya Omega: Ultimate Cosmo — PSP English Translation
 
-> **Status: RC 1.00 prepared for public release.**
+> **Status: Public Release Candidate — RC 1.00 available.**
 
 An independent English localization project for **Saint Seiya Omega: Ultimate Cosmo** on PlayStation Portable.
 
@@ -13,7 +13,7 @@ An independent English localization project for **Saint Seiya Omega: Ultimate Co
 - **Translation:** All 1,795 Story Mode dialogue entries across all seven routes
 - **Testing:** Main content checked by the project owner; exhaustive independent playthrough and every visual variant have not been certified
 
-RC 1.00 is prepared for a public pre-release. The patch will be downloadable from [GitHub Releases](https://github.com/wakabayashy/Saint-Seiya-Omega-Ultimate-Cosmo-PSP-English/releases) once uploaded.
+**[Download the RC 1.00 patch](https://github.com/wakabayashy/Saint-Seiya-Omega-Ultimate-Cosmo-PSP-English/releases/download/v1.00-rc/Saint_Seiya_Omega_Ultimate_Cosmo_English_RC_1.00.zip)** · [Release notes](https://github.com/wakabayashy/Saint-Seiya-Omega-Ultimate-Cosmo-PSP-English/releases/tag/v1.00-rc)
 
 ## Localization Scope
 
