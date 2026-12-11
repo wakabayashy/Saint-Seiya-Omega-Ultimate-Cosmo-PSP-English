@@ -1,12 +1,14 @@
 # Saint Seiya Omega: Ultimate Cosmo — PSP English Translation
 
-> **Status: Corrected RC 1.00 (R091) prepared for public re-release.**
+> **Status: Public Release Candidate — corrected RC 1.00 R091 available.**
 
 An independent English localization project for **Saint Seiya Omega: Ultimate Cosmo** on PlayStation Portable.
 
 ## Important Notice
 
-The earlier RC 1.00 was withdrawn following a serious startup issue. Do not use or redistribute that superseded build. Revision R091 is the corrected release candidate; the download will be announced once the replacement archive has been uploaded and verified.
+The earlier RC 1.00 was withdrawn following a serious startup issue. Do not use or redistribute that superseded build. Revision R091 is now publicly available as a corrected pre-release. The earlier archive has been removed from the release. The uploaded R091 archive has been verified against its SHA-256 checksum.
+
+**[Download the corrected RC 1.00 R091 patch](https://github.com/wakabayashy/Saint-Seiya-Omega-Ultimate-Cosmo-PSP-English/releases/download/v1.00-rc/Saint_Seiya_Omega_Ultimate_Cosmo_English_RC_1.00_R091.zip)** · [Release notes](https://github.com/wakabayashy/Saint-Seiya-Omega-Ultimate-Cosmo-PSP-English/releases/tag/v1.00-rc)
 
 ## Release Candidate 1.00 — Revision R091
 
@@ -51,7 +53,7 @@ The replacement ZIP passed archive integrity checks. The BPS command structure (
 
 ## Feedback
 
-Player feedback and bug reports are welcome after the corrected release becomes available. Please include the affected route, scene or menu, screenshots if possible, steps to reproduce the issue and the hardware or emulator used.
+Player feedback and bug reports are welcome. Please include the affected route, scene or menu, screenshots if possible, steps to reproduce the issue and the hardware or emulator used.
 
 ## Community and Project Links
 
