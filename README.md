@@ -1,22 +1,57 @@
 # Saint Seiya Omega: Ultimate Cosmo — PSP English Translation
 
-> **Status: Release candidate withdrawn — stability fixes in progress.**
+> **Status: Corrected RC 1.00 (R091) prepared for public re-release.**
 
 An independent English localization project for **Saint Seiya Omega: Ultimate Cosmo** on PlayStation Portable.
 
-## Current Status
+## Important Notice
 
-The RC 1.00 release candidate has been withdrawn following a serious crash. I am investigating stability issues and will carry out further testing before making a new patch available.
+The earlier RC 1.00 was withdrawn following a serious startup issue. Do not use or redistribute that superseded build. Revision R091 is the corrected release candidate; the download will be announced once the replacement archive has been uploaded and verified.
+
+## Release Candidate 1.00 — Revision R091
 
 - **Platform:** PlayStation Portable (PSP)
 - **Japanese game ID:** NPJH50699
-- **Development:** Stability fixes and testing in progress
-- **Public release:** Suspended
-- **New release date:** Not announced
+- **Patch format:** BPS
+- **Translation:** All 1,795 Story Mode dialogue entries across seven routes, menus, character names, attacks, combos, opening/cutscene and credits localization, title screen, warnings, Story Select, gallery, save and PSP presentation graphics.
 
-## Important Notice
+### Changes since the earlier release candidate
 
-If you already downloaded RC 1.00, please do not use or redistribute that build. A corrected version will be announced once the issue has been investigated and the relevant fixes have been validated.
+- **R089:** Restored native dimensions for all 24 character-name graphics in Characters; corrected overlapping CPU and PvP statistics in My Data.
+- **R090:** English PSP game title in PARAM.SFO; original game ID and other metadata preserved.
+- **R091:** Updated startup memory initialization to address an intermittent freeze. The project author confirmed the startup correction in local in-game testing.
+
+## Installation
+
+1. Obtain your own matching, unmodified Japanese ISO (NPJH50699).
+2. Extract the R091 archive and apply the BPS patch using a compatible patcher.
+3. Save the English output under a different name. Do not patch an earlier English ISO.
+4. If using a CHD, first convert it back to the matching original ISO.
+
+No additional installation steps or special configuration are required according to the supplied R091 release documentation. No game ISO, emulator or savedata is included.
+
+## Validation and limitations
+
+The replacement ZIP passed archive integrity checks. The BPS command structure (123 commands), source and target sizes, patch CRC32 and SHA-256 match the supplied checksums. The project author confirmed local startup testing of the corrected English build. Full application of this revision's BPS to the original ISO was not independently tested here. A full playthrough and real-hardware compatibility have not been certified. The target ISO SHA-256 is not available for R091.
+
+## R091 checksums
+
+- **Archive:** `Saint_Seiya_Omega_Ultimate_Cosmo_English_RC_1.00_R091.zip`
+- **Archive size:** 15,415,502 bytes
+- **Archive SHA-256:** `c80c15dfd77211892eb268b9ef5d9c74d5c56ee4f41fb35a1fd4c8368466cf95`
+- **BPS SHA-256:** `0cd60c51e65f718c827e9f8d0d6e90dc6099ed988b80438646e7f1953c152c20`
+- **BPS patch CRC32:** `812F9CCD`
+
+| ISO | Size (bytes) | CRC32 |
+| --- | ---: | --- |
+| Matching original Japanese ISO | 941096960 | D9D36D50 |
+| Expected English R091 output ISO | 1029113856 | 4465FA65 |
+
+- **Original ISO SHA-256:** `d43597d7dd9b054b5316845cf6338a7be217c13be92e4d8179ce00dc273f82b2`
+
+## Feedback
+
+Player feedback and bug reports are welcome after the corrected release becomes available. Please include the affected route, scene or menu, screenshots if possible, steps to reproduce the issue and the hardware or emulator used.
 
 ## Community and Project Links
 
