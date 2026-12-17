@@ -10,6 +10,17 @@ The earlier RC 1.00 was withdrawn following a serious startup issue. Do not use 
 
 **[Download the corrected RC 1.00 R091 patch](https://github.com/wakabayashy/Saint-Seiya-Omega-Ultimate-Cosmo-PSP-English/releases/download/v1.00-rc/Saint_Seiya_Omega_Ultimate_Cosmo_English_RC_1.00_R091.zip)** · [Release notes](https://github.com/wakabayashy/Saint-Seiya-Omega-Ultimate-Cosmo-PSP-English/releases/tag/v1.00-rc)
 
+## R176 Video Update
+
+The R176 video update is available separately. The archive includes two installers:
+
+- **Clean Japanese ISO:** Run `INSTALLER_R176.cmd`. It applies the English R091 patch and then installs the five R176 videos with English subtitles.
+- **Existing English R007/RC1 ISO with the four cinematics already patched:** Run `INSTALLER_UPDATE_R007_ENDING_R176.cmd`. It updates the ending video and adds English subtitles to all four cinematics.
+
+[Download OMEGA_R176_PATCH_VIDEO.zip](https://github.com/wakabayashy/Saint-Seiya-Omega-Ultimate-Cosmo-PSP-English/releases/download/v1.00-rc/OMEGA_R176_PATCH_VIDEO.zip)
+
+Use the installer that matches your current ISO. The Japanese source ISO is not included.
+
 ## Release Candidate 1.00 — Revision R091
 
 - **Platform:** PlayStation Portable (PSP)
