@@ -1,10 +1,10 @@
 # Saint Seiya Omega: Ultimate Cosmo — PSP English Translation
 
-> **Status: Complete — Final English Release v1.0 (R178), December 24, 2026.**
+> **Status: Complete — Final English Release v1.0.1 (R179), December 26, 2026.**
 
 An independent English localization project for **Saint Seiya Omega: Ultimate Cosmo** on PlayStation Portable.
 
-**[Download the final v1.0 patch](https://github.com/wakabayashy/Saint-Seiya-Omega-Ultimate-Cosmo-PSP-English/releases/tag/v1.0)**
+**[Download the final v1.0.1 patch](https://github.com/wakabayashy/Saint-Seiya-Omega-Ultimate-Cosmo-PSP-English/releases/tag/v1.0.1)**
 
 ## Final release
 
@@ -16,21 +16,24 @@ An independent English localization project for **Saint Seiya Omega: Ultimate Co
 - English subtitles for opening, cinematics and ending videos.
 - Improved Gallery names and corrected stretched and blurry Story Mode names.
 - All previous fixes included.
+- R179: Fixed an incorrect pronoun referring to Sonia in Stage 4 of Yuna's story and reviewed pronoun usage throughout Yuna's story.
 
 ## Installation
 
 1. Obtain your own clean Japanese ISO (NPJH50699).
 2. Make a backup and open Delta Patcher.
-3. Select the original Japanese ISO and `Saint_Seiya_Omega_EN_R178_FULL.xdelta`.
+3. Select the original Japanese ISO and `Saint_Seiya_Omega_EN_R179_FULL.xdelta`.
 4. Apply the patch.
 
 Required original ISO SHA-1: `7d62c299dc5816c0630faeb7354fa195be64f3fe`.
 
-Do not apply this patch to an already patched ISO. R178 supersedes all previous release candidates and separate video updates.
+Do not apply the full patch to an already patched ISO. R179 supersedes all previous release candidates and separate video updates.
+
+**Already using R178?** Apply `Saint_Seiya_Omega_R178_to_R179.xdelta` to your existing R178 English ISO instead.
 
 ## Final testing
 
-The beta tester completed all seven Story Mode routes and checked every character's combo list, all game modes and all options. No outstanding issues were reported. This validation covers the base game; DLC coverage and real-hardware compatibility have not been independently established.
+The beta tester completed all seven Story Mode routes and checked every character's combo list, all game modes and all options. A subsequently reported pronoun issue in Yuna's story was corrected in R179. This validation covers the base game; DLC coverage and real-hardware compatibility have not been independently established.
 
 ## Earlier revisions
 
@@ -39,6 +42,7 @@ The beta tester completed all seven Story Mode routes and checked every characte
 - R091: Startup memory initialization fix.
 - R176: Video subtitle update.
 - R178: Final cumulative patch, including Story Mode character-name corrections.
+- R179: Yuna's story pronoun correction.
 
 ## Feedback
 
